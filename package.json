@@ -1,7 +1,7 @@
 {
   "name": "sistema-escolar-js",
   "version": "1.0.0",
-  "description": "",
+  "description": "API e interface de gestão escolar",
   "homepage": "https://github.com/VitorHens/Sistema-escolar-JS#readme",
   "bugs": {
     "url": "https://github.com/VitorHens/Sistema-escolar-JS/issues"
@@ -13,11 +13,13 @@
   "license": "ISC",
   "author": "Felipe Gamez Sanches & Vitor Hens Fernanddes Andrade",
   "type": "commonjs",
-  "main": "index.js",
+  "main": "app.JS",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.JS"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.24.6"
   }
 }
